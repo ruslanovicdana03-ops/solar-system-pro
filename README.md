@@ -1,2 +1,21 @@
-# solar-system-pro
-An interactive 3D Solar System simulator featuring realistic planets, orbital motion, space exploration, and real-time controls.
+# SOLAR SYSTEM
+
+Интерактивная учебная визуализация Солнечной системы на HTML, CSS и JavaScript.
+
+## Возможности
+- Анимированные орбиты восьми планет.
+- Выбор планеты и просмотр справочной информации.
+- Управление скоростью, пауза и сброс.
+- Адаптивный интерфейс для телефона и компьютера.
+
+## Файлы
+- `index.html` — структура страницы.
+- `style.css` — оформление и анимация.
+- `planets.js` — справочные данные планет.
+- `controls.js` — управление симуляцией.
+- `script.js` — логика интерфейса.
+
+## Публикация
+GitHub → Settings → Pages → Deploy from a branch → main → /(root).
+
+Орбиты условные и не в масштабе; анимация не является физической симуляцией.
